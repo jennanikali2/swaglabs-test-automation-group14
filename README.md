@@ -17,3 +17,9 @@ https://www.saucedemo.com/
 - Robot Framework
 - Playwright
 - GitHub
+
+##Branches
+- Everyone has own branch where you can see commits
+
+## Pull requests
+- Will be updated during the changes
