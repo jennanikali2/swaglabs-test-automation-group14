@@ -1,0 +1,14 @@
+# Robot Framework reports
+log.html
+report.html
+output.xml
+
+# Screenshots
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
