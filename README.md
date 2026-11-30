@@ -1,3 +1,10 @@
+<<<<<<< HEAD
+# Jenna's tests during the project
+
+##Test cases
+- TS-SORT-01
+- TS-DATA-01
+- TS-USER-01
 # swaglabs-test-automation-group14
 
 ## Team Members
@@ -23,3 +30,4 @@ https://www.saucedemo.com/
 
 ## Pull requests
 - Will be updated during the changes
+>>>>>>> origin/setup/playwright-project
