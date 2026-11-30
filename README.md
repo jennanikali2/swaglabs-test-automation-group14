@@ -12,7 +12,7 @@ https://www.saucedemo.com/
 - Create repeatable automated tests
 - Compare Robot Framework and Playwright
 
-## Test scope (Test Plan)
+## Test scope 
 
 The scope covers the main workflows a shopper uses to log in, find a product and complete a purchase, because a failure there would stop the user from buying. Testing is done through the user interface, in the browser, as both manual and automated functional tests.
 
@@ -25,7 +25,7 @@ The scope covers the main workflows a shopper uses to log in, find a product and
 | Checkout | Required fields, overview totals, finish, confirmation | 
 | Data / state management | Reset App State, cart kept after page refresh | 
 
-## Test scenarios (Test Plan)
+## Test scenarios 
 
 The plan covers 11 scenarios: 6 High, 4 Medium and 1 Low priority. Each scenario ID is also used in the test names in this repository, so every automated test can be traced back to the Test Plan. The full purchase journey (TS-E2E-01) is automated in both tools so the two approaches can be compared.
 
