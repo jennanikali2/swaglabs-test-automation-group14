@@ -1,8 +1,8 @@
 ### Test cases – Swag Labs (saucedemo.com)
 
 ## Group Introduction 
-Course / assignment : Test Plan for the Project – Group Work (Group 14)
-Group members: Riku Papinniemi · Jenna Nikali · Ji Choi
+- Course / assignment : Test Plan for the Project – Group Work (Group 14)
+- Group members: Riku Papinniemi · Jenna Nikali · Ji Choi
 
 ## Application Under Test
 https://www.saucedemo.com/
@@ -12,12 +12,12 @@ https://www.saucedemo.com/
 - Create repeatable automated tests
 - Compare Robot Framework and Playwright
 
-## Test scope (Test Plan, section 3)
+## Test scope (Test Plan)
 
 The scope covers the main workflows a shopper uses to log in, find a product and complete a purchase, because a failure there would stop the user from buying. Testing is done through the user interface, in the browser, as both manual and automated functional tests.
 
 | Area | In scope |
-|---|---|---|
+|---|---|
 | Authentication | Login, logout, locked-out user, invalid credentials, empty fields | 
 | Product list and sorting | Sort by name and by price |
 | Product details | Open details page, add to cart from details, back to products |
