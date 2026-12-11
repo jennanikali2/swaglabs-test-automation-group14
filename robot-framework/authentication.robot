@@ -1,7 +1,6 @@
 
 *** Settings ***
-Resource    ../resources/keywords.robot
-
+Resource    keywords.robot
 *** Test Cases ***
 TC-AUTH-01 Successful Login
     Open Swag Labs
