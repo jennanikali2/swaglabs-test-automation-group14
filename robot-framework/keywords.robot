@@ -1,21 +1,22 @@
 
 *** Settings ***
-Library    Browser
-Resource    variables.robot
+Library    SeleniumLibrary
+Resource   variables.robot
 
 *** Keywords ***
 Open Swag Labs
-    New Browser    chromium    headless=False
-    New Page    ${URL}
+    Open Browser    ${URL}    chrome
+    Maximize Browser Window
 
 Login With Credentials
     [Arguments]    ${username}    ${password}
-    Fill Text    id=user-name    ${username}
-    Fill Text    id=password    ${password}
-    Click    id=login-button
+    Input Text    id=user-name    ${username}
+    Input Text    id=password    ${password}
+    Click Element    id=login-button
 
 Verify Products Page
-    ${title}=    Get Text    .title
+    Wait Until Element Is Visible    class=title
+    ${title}=    Get Text    class=title
     Should Be Equal    ${title}    Products
 
 Close Swag Labs

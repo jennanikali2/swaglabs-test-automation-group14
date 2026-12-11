@@ -1,6 +1,7 @@
 
 *** Settings ***
 Resource    keywords.robot
+
 *** Test Cases ***
 TC-AUTH-01 Successful Login
     Open Swag Labs
@@ -8,10 +9,11 @@ TC-AUTH-01 Successful Login
     Verify Products Page
     Close Swag Labs
 
+
 TC-AUTH-02 Locked Out User
     Open Swag Labs
     Login With Credentials    ${LOCKED_USER}    ${PASSWORD}
-    ${error}=    Get Text    [data-test="error"]
+    Wait Until Page Contains Element    css=[data-test="error"]    timeout=10s
+    ${error}=    Get Text    css=[data-test="error"]
     Should Be Equal    ${error}    Epic sadface: Sorry, this user has been locked out.
     Close Swag Labs
-
