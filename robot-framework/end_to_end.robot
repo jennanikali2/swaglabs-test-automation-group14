@@ -1,5 +1,5 @@
 *** Settings ***
-Resource    ../resources/keywords.robot
+Resource    keywords.robot
 
 *** Test Cases ***
 TC-E2E-01 Complete Purchase Journey

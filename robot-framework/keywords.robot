@@ -1,7 +1,7 @@
 
 *** Settings ***
 Library    Browser
-Resource   ../variables/variables.robot
+Resource    variables.robot
 
 *** Keywords ***
 Open Swag Labs
